@@ -1,0 +1,8 @@
+{
+  "name": "Aayush Natural Gas Technology",
+  "description": "TC / RTO Approved CNG Retrofitting Center and Cylinder Hydro-Testing Hub in Chembur, Mumbai for LMV, LCV, and HCV fleets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
